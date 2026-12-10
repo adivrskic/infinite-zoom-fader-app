@@ -1,0 +1,171 @@
+{
+  "desktop": [
+    {
+      "src": "/images/car-1-1600.webp",
+      "srcSet": "/images/car-1-960.webp 960w, /images/car-1-1600.webp 1600w, /images/car-1-2400.webp 2400w",
+      "width": 2400,
+      "height": 1635,
+      "bytes": [
+        65284,
+        142074,
+        253476
+      ]
+    },
+    {
+      "src": "/images/car-2-1600.webp",
+      "srcSet": "/images/car-2-960.webp 960w, /images/car-2-1600.webp 1600w, /images/car-2-2400.webp 2400w",
+      "width": 2400,
+      "height": 1600,
+      "bytes": [
+        34290,
+        70560,
+        121584
+      ]
+    },
+    {
+      "src": "/images/car-3-1600.webp",
+      "srcSet": "/images/car-3-960.webp 960w, /images/car-3-1600.webp 1600w, /images/car-3-2400.webp 2400w",
+      "width": 2400,
+      "height": 1600,
+      "bytes": [
+        70734,
+        156562,
+        280546
+      ]
+    },
+    {
+      "src": "/images/car-4-1600.webp",
+      "srcSet": "/images/car-4-960.webp 960w, /images/car-4-1600.webp 1600w, /images/car-4-2400.webp 2400w",
+      "width": 2400,
+      "height": 1600,
+      "bytes": [
+        44284,
+        91312,
+        170908
+      ]
+    },
+    {
+      "src": "/images/car-5-1600.webp",
+      "srcSet": "/images/car-5-960.webp 960w, /images/car-5-1600.webp 1600w, /images/car-5-2400.webp 2400w",
+      "width": 2400,
+      "height": 1735,
+      "bytes": [
+        33062,
+        68686,
+        116146
+      ]
+    },
+    {
+      "src": "/images/car-6-1600.webp",
+      "srcSet": "/images/car-6-960.webp 960w, /images/car-6-1600.webp 1600w, /images/car-6-2400.webp 2400w",
+      "width": 2400,
+      "height": 1379,
+      "bytes": [
+        43360,
+        90482,
+        160086
+      ]
+    },
+    {
+      "src": "/images/car-7-1600.webp",
+      "srcSet": "/images/car-7-960.webp 960w, /images/car-7-1600.webp 1600w, /images/car-7-2400.webp 2400w",
+      "width": 2400,
+      "height": 1600,
+      "bytes": [
+        44214,
+        101478,
+        200224
+      ]
+    },
+    {
+      "src": "/images/car-8-1600.webp",
+      "srcSet": "/images/car-8-960.webp 960w, /images/car-8-1600.webp 1600w, /images/car-8-2400.webp 2400w",
+      "width": 2400,
+      "height": 1602,
+      "bytes": [
+        27784,
+        61370,
+        111248
+      ]
+    },
+    {
+      "src": "/images/car-9-1600.webp",
+      "srcSet": "/images/car-9-960.webp 960w, /images/car-9-1600.webp 1600w, /images/car-9-2400.webp 2400w",
+      "width": 2400,
+      "height": 1600,
+      "bytes": [
+        91242,
+        187886,
+        338784
+      ]
+    },
+    {
+      "src": "/images/car-10-1600.webp",
+      "srcSet": "/images/car-10-960.webp 960w, /images/car-10-1600.webp 1600w, /images/car-10-2400.webp 2400w",
+      "width": 2400,
+      "height": 1600,
+      "bytes": [
+        23066,
+        46190,
+        98618
+      ]
+    }
+  ],
+  "mobile": [
+    {
+      "src": "/images/car-tall-1-960.webp",
+      "srcSet": "/images/car-tall-1-640.webp 640w, /images/car-tall-1-960.webp 960w, /images/car-tall-1-1440.webp 1440w",
+      "width": 1440,
+      "height": 2160,
+      "bytes": [
+        32508,
+        55528,
+        93750
+      ]
+    },
+    {
+      "src": "/images/car-tall-2-960.webp",
+      "srcSet": "/images/car-tall-2-640.webp 640w, /images/car-tall-2-960.webp 960w, /images/car-tall-2-1440.webp 1440w",
+      "width": 1440,
+      "height": 1800,
+      "bytes": [
+        45594,
+        79454,
+        134600
+      ]
+    },
+    {
+      "src": "/images/car-tall-3-960.webp",
+      "srcSet": "/images/car-tall-3-640.webp 640w, /images/car-tall-3-960.webp 960w, /images/car-tall-3-1440.webp 1440w",
+      "width": 1440,
+      "height": 1800,
+      "bytes": [
+        16908,
+        31330,
+        58130
+      ]
+    },
+    {
+      "src": "/images/car-tall-4-960.webp",
+      "srcSet": "/images/car-tall-4-640.webp 640w, /images/car-tall-4-960.webp 960w, /images/car-tall-4-1440.webp 1440w",
+      "width": 1440,
+      "height": 2160,
+      "bytes": [
+        41910,
+        83618,
+        161438
+      ]
+    },
+    {
+      "src": "/images/car-tall-5-960.webp",
+      "srcSet": "/images/car-tall-5-640.webp 640w, /images/car-tall-5-960.webp 960w, /images/car-tall-5-1440.webp 1440w",
+      "width": 1440,
+      "height": 2160,
+      "bytes": [
+        33076,
+        59388,
+        105808
+      ]
+    }
+  ]
+}

@@ -1,70 +1,34 @@
-# Getting Started with Create React App
+# Infinite Zoom Fader site
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+The demo, playground and docs for [infinite-zoom-fader](https://github.com/adivrskic/infinite-zoom-fader), a React component that slowly zooms and cross-fades photos. It is live at [infinite-zoom-fader.netlify.app](https://infinite-zoom-fader.netlify.app/), which also hosts the component's MCP server at `/mcp`.
 
-## Available Scripts
+## What's here
 
-In the project directory, you can run:
+- A full-screen hero that uses the component with separate photos for wide and narrow screens.
+- A playground where every setting is a control, the preview updates as you change it, and the code underneath always matches. Settings live in the address, so a link reproduces them. You can drop your own photos on the preview; they stay in the browser.
+- The docs, generated from the props list in the package, so they can't drift from the README.
+- A section on using the component with AI assistants, and the hosted MCP server itself (`netlify/functions/mcp.mts`).
 
-### `npm start`
+## Commands
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```sh
+npm install
+npm run dev        # the site, using the installed package
+npm run dev:lib    # the site, using ../infinite-zoom-fader/src directly, so changes to the component show at once
+npm run build      # typecheck, build, then prerender the HTML into dist/
+npm run check      # build, then check titles, metadata, image sizes and the JavaScript budget
+npm run preview    # serve dist/ with the same security headers as production
+npm run images     # remake the photos, social image and icons from assets/originals
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## How it's built
 
-### `npm test`
+- Vite and React 19, written in TypeScript, with no other runtime dependencies.
+- The page is prerendered at build time (`src/entry-server.tsx` and `scripts/prerender.mjs`), so search engines and link previews see the full page and the first photo is in the HTML. The browser then hydrates it.
+- Photos are WebP at three widths with `srcset`, made by `scripts/optimize-images.mjs` from the originals in `assets/originals`. A full-screen photo is 100 to 330 KB.
+- The build also writes `llms.txt`, `robots.txt`, `sitemap.xml`, a themed `404.html` and Netlify's `_headers` (from `scripts/headers.mjs`, which sets a Content-Security-Policy that `npm run preview` also serves).
+- `netlify.toml` sets the build command, the `dist` folder and the functions folder.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Deploying
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Netlify builds it with `npm run build`. The package is a `file:` dependency on `../infinite-zoom-fader` while version 4 is unpublished; once 4.0.0 is on npm, change it to `"infinite-zoom-fader": "^4.0.0"` and run `npm install`, or Netlify won't find it.
